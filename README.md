@@ -44,4 +44,4 @@ A request first passes `requestId`, `logger` and `express.json()`. The router ma
 
 ## AI usage statement
 
-Claude (Anthropic) was used to convert my Assignment 1 code into this Express MVC project, including the code, README and Postman collection. My Assignment 1 was scaffolded with help from Gemini.
+Claude helped me understand the assignment requirements and verify the correctness of my code.
